@@ -21,30 +21,34 @@ The objective is to help marketing teams identify the most effective channels an
 
 ---
 
-# 📁 Project Structure
+## 📁 Project Structure
 
 ```text
 Marketing_Attribution_Project/
+│
+├── .vscode/
+│   └── settings.json
+│
+├── Dashboard/
+│   └── Marketing Attribution Analysis Dashboard.pbix
 │
 ├── data/
 │   ├── conversions.csv
 │   ├── customer_journey.csv
 │   └── marketing_spend.csv
 │
-├── notebooks/
-│   └── EDA & Data Cleaning
-│
 ├── sql/
+│   ├── cac_analysis.sql
+│   ├── cpc_analysis.sql
 │   ├── first_touch_results.sql
 │   ├── last_touch_results.sql
 │   ├── linear_attribution_results.sql
-│   ├── total_spend.sql
-│   ├── cpc_analysis.sql
-│   ├── cac_analysis.sql
 │   ├── roas_analysis.sql
-│   └── star_schema.sql
+│   ├── star_schema.sql
+│   ├── total_spend.pgsql
+│   ├── total_spend.sql
+│   └── postgres.session.sql
 │
-├── Marketing Attribution Analysis Dashboard.pbix
 └── README.md
 ```
 
