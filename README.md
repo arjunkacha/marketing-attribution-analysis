@@ -10,14 +10,16 @@ The objective is to help marketing teams identify the most effective channels an
 
 ---
 
-# 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python (Pandas)
 - PostgreSQL
 - SQL
 - Power BI
 - CSV Datasets
-- Git & GitHub
+- Visual Studio Code
+- Git
+- GitHub
 
 ---
 
