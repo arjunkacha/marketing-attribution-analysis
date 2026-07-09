@@ -1,76 +1,180 @@
-# 📊 Marketing Attribution Analysis
+# 📊 Marketing Attribution Analysis Dashboard
 
 ## 🚀 Project Overview
 
-This project focuses on analyzing customer journey data and marketing campaign performance using attribution modeling techniques.
+This project implements a **Multi-Touch Marketing Attribution & ROI Dashboard** to analyze customer journeys across multiple marketing channels.
 
-The objective is to understand how different marketing channels contribute to customer conversions by processing and analyzing marketing datasets using SQL and PostgreSQL.
+Using Python, PostgreSQL, SQL, and Power BI, the project cleans marketing datasets, implements attribution models, calculates key marketing KPIs, and visualizes campaign performance through an interactive dashboard.
 
----
-
-## 🛠️ Tools Used
-
-* PostgreSQL
-* SQL
-* CSV Datasets
-* GitHub
+The objective is to help marketing teams identify the most effective channels and optimize advertising budgets using data-driven insights.
 
 ---
 
-## 📁 Project Structure
+# 🛠️ Technologies Used
+
+- Python (Pandas)
+- PostgreSQL
+- SQL
+- Power BI
+- CSV Datasets
+- Git & GitHub
+
+---
+
+# 📁 Project Structure
 
 ```text
-data/       - Source datasets
-sql/        - Attribution SQL queries
+Marketing_Attribution_Project/
+│
+├── data/
+│   ├── conversions.csv
+│   ├── customer_journey.csv
+│   └── marketing_spend.csv
+│
+├── notebooks/
+│   └── EDA & Data Cleaning
+│
+├── sql/
+│   ├── first_touch_results.sql
+│   ├── last_touch_results.sql
+│   ├── linear_attribution_results.sql
+│   ├── total_spend.sql
+│   ├── cpc_analysis.sql
+│   ├── cac_analysis.sql
+│   ├── roas_analysis.sql
+│   └── star_schema.sql
+│
+├── Marketing Attribution Analysis Dashboard.pbix
+└── README.md
 ```
 
 ---
 
-## 📅 Week 1: Data Ingestion & Exploratory Data Analysis (EDA)
+# 📅 Week 1 – Data Ingestion & Exploratory Data Analysis (EDA)
 
 ### Tasks Completed
 
-* Collected and imported marketing datasets.
-* Analyzed customer journey, conversion, and marketing spend data.
-* Performed data validation and quality checks.
-* Explored relationships between channels, conversions, and revenue.
-* Prepared datasets for database loading.
+- Imported marketing datasets.
+- Performed exploratory data analysis (EDA).
+- Validated data quality.
+- Handled missing values.
+- Standardized data formats.
+- Explored customer journey patterns.
+- Prepared datasets for database loading.
 
-### Datasets Used
+### Datasets
 
-* conversions.csv
-* customer_journey.csv
-* marketing_spend.csv
+- conversions.csv
+- customer_journey.csv
+- marketing_spend.csv
 
 ---
 
-## 📅 Week 2: Advanced SQL & Attribution Logic
+# 📅 Week 2 – Advanced SQL & Attribution Logic
 
 ### Tasks Completed
 
-* Loaded cleaned datasets into PostgreSQL.
-* Created relational database tables.
-* Developed SQL queries for attribution analysis.
-* Implemented First Touch Attribution logic.
-* Implemented Linear Attribution logic.
-* Utilized SQL Window Functions for customer journey sequencing.
+- Loaded cleaned datasets into PostgreSQL.
+- Designed relational database tables.
+- Implemented attribution logic using SQL.
+- Developed customer journey sequencing using Window Functions.
+- Generated attribution reports.
+
+### Attribution Models
+
+- First Touch Attribution
+- Last Touch Attribution
+- Linear Attribution
 
 ### SQL Concepts Used
 
-* JOINs
-* Common Table Expressions (CTEs)
-* ROW_NUMBER()
-* PARTITION BY
-* ORDER BY
-* Aggregation Functions
+- JOIN
+- CTE (Common Table Expressions)
+- ROW_NUMBER()
+- PARTITION BY
+- ORDER BY
+- GROUP BY
+- Aggregate Functions
 
 ---
 
-## 🎯 Attribution Models Implemented
+# 📅 Week 3 – KPI Calculation & Data Modeling
+
+### Business KPIs Calculated
+
+- Total Marketing Spend
+- Total Revenue
+- Cost Per Click (CPC)
+- Customer Acquisition Cost (CAC)
+- Return on Ad Spend (ROAS)
+
+### Data Modeling
+
+Designed a **Star Schema** consisting of:
+
+- Fact Marketing Table
+- Customer Journey Dimension
+- Campaign Dimension
+- Channel Dimension
+
+The model was optimized for Business Intelligence reporting.
+
+---
+
+# 📅 Week 4 – Power BI Dashboard & Executive Reporting
+
+### Interactive Dashboard Features
+
+- KPI Cards
+  - Total Revenue
+  - Total Spend
+  - Total Conversions
+  - ROAS
+  - CAC
+
+- Revenue by Channel
+
+- Total Spend by Channel
+
+- ROAS by Channel
+
+- CAC by Channel
+
+- First Touch Attribution
+
+- Last Touch Attribution
+
+- Linear Attribution
+
+- ROI Scatter Plot (Spend vs Revenue)
+
+- Conversion Funnel
+
+- Executive Summary
+
+---
+
+# 📈 Business Insights
+
+The dashboard enables marketing teams to:
+
+- Compare marketing channel performance.
+- Evaluate attribution models.
+- Measure advertising efficiency.
+- Identify high-performing campaigns.
+- Optimize marketing budget allocation using KPIs.
+
+---
+
+# 🎯 Attribution Models Implemented
 
 ### First Touch Attribution
 
-Assigns full conversion credit to the first marketing channel encountered by the customer.
+Assigns 100% conversion credit to the first marketing channel that interacted with the customer.
+
+### Last Touch Attribution
+
+Assigns 100% conversion credit to the final marketing channel before conversion.
 
 ### Linear Attribution
 
@@ -78,14 +182,40 @@ Distributes conversion credit equally across all customer touchpoints.
 
 ---
 
-## ✅ Mid Review Progress Summary
+# 📊 Dashboard Preview
 
-Successfully completed:
+The Power BI dashboard provides interactive visualizations for:
 
-* Dataset acquisition and exploration
-* Data preparation and validation
-* PostgreSQL database setup
-* Attribution model implementation using SQL
-* Customer journey analysis using window functions
+- Marketing Spend
+- Revenue Analysis
+- Attribution Comparison
+- ROI Analysis
+- Customer Acquisition Cost
+- Conversion Funnel
+- Executive Summary
 
-The project is progressing according to the internship timeline and is ready for the next development phase.
+---
+
+# ✅ Project Status
+
+✔ Week 1 Completed
+
+✔ Week 2 Completed
+
+✔ Week 3 Completed
+
+✔ Week 4 Completed
+
+🎉 **Project Successfully Completed**
+
+---
+
+# 👨‍💻 Author
+
+**Arjun Kacha**
+
+B.Tech Information Technology
+
+CHARUSAT University
+
+GitHub: https://github.com/arjunkacha
