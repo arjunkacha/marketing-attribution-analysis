@@ -47,7 +47,6 @@ Marketing_Attribution_Project/
 │   ├── linear_attribution_results.sql
 │   ├── roas_analysis.sql
 │   ├── star_schema.sql
-│   ├── total_spend.pgsql
 │   ├── total_spend.sql
 │   └── postgres.session.sql
 │
